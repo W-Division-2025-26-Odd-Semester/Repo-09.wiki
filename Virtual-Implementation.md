@@ -30,6 +30,6 @@
 ***
 <img width="1265" height="772" alt="Screenshot 2026-01-18 211239" src="https://github.com/user-attachments/assets/6c9874ab-406f-419a-b503-34d1b2c7344f" />
 
-7)  Final Printing mechanism blade
+7)  Final Printing mechanism Assembly
 ***
 <img width="669" height="418" alt="Screenshot 2026-01-18 211451" src="https://github.com/user-attachments/assets/81db9680-2195-4e2a-9ed8-fa5c2f42aef7" />
