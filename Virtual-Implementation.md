@@ -1,1 +1,31 @@
-<img width="1379" height="786" alt="Screenshot 2026-01-18 202331" src="https://github.com/user-attachments/assets/10c37ed5-231e-4b4b-97a1-e51cde10d070" />
+3D Modelling
+***
+5.2.1 3D parts 
+***
+
+1)Assembly base frame
+***
+<img width="1379" height="786" alt="Screenshot 2026-01-18 202331" src="https://github.com/user-attachments/assets/382d3537-b237-4ad4-8dd1-d5c3e7207112" />
+ 
+
+2)Frame support
+***
+
+<img width="1187" height="726" alt="Screenshot 2026-01-18 203613" src="https://github.com/user-attachments/assets/6389305d-de65-466e-9e2b-7adabe728e92" />
+
+3)Cam Disc
+***
+<img width="1173" height="672" alt="Screenshot 2026-01-18 203807" src="https://github.com/user-attachments/assets/e46a0b94-4587-4457-b798-b9723ce2defa" />
+
+4) slider
+***
+<img width="1178" height="764" alt="Screenshot 2026-01-18 205512" src="https://github.com/user-attachments/assets/d68b5bd3-589c-4bc0-9306-77cdad2d8959" />
+
+5) Assembly slider
+***
+<img width="750" height="592" alt="Screenshot 2026-01-18 210205" src="https://github.com/user-attachments/assets/e9d8e37d-abf5-415b-a07c-8d9168769a0d" />
+
+
+6) Ink dispensing blade
+***
+<img width="1265" height="772" alt="Screenshot 2026-01-18 211239" src="https://github.com/user-attachments/assets/6c9874ab-406f-419a-b503-34d1b2c7344f" />
