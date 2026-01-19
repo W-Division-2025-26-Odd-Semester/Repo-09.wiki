@@ -1,3 +1,21 @@
+2d sketches
+***
+2d sketch of final assembly
+***
+
+<img width="943" height="703" alt="Screenshot 2026-01-19 124847" src="https://github.com/user-attachments/assets/098f872b-50c6-4fcd-965b-077969fbbd00" />
+
+2d sketch of my input asembly 
+***
+<img width="542" height="721" alt="Screenshot 2026-01-19 125058" src="https://github.com/user-attachments/assets/6bc4d4ef-f70f-44f4-a533-f7374184d7c7" />
+
+***
+2d sketch of output assembly
+***
+<img width="554" height="749" alt="Screenshot 2026-01-19 125238" src="https://github.com/user-attachments/assets/b821c764-a664-45d7-bfed-38f5b5aa1516" />
+
+***
+
 3D Modelling
 ***
 5.2.1 3D parts 
@@ -43,4 +61,3 @@
 ***
 
 
-<img width="537" height="807" alt="Screenshot 2026-01-19 065227" src="https://github.com/user-attachments/assets/b641baf3-b0f2-4738-bd2f-2b3dc08a051f" />
