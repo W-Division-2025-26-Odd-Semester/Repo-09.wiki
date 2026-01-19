@@ -37,6 +37,8 @@
 8) circuit connection diagram 
 ***
 <img width="1160" height="750" alt="Screenshot 2026-01-18 222948" src="https://github.com/user-attachments/assets/0161ffcb-9181-49dd-a67e-d04cc2ae51cd" />
+
+
 9) FLOW CHART
 ***
 
